@@ -24,7 +24,7 @@ A beautiful, modern web application that helps students get instant summaries, d
 
 - **Backend**: Flask (Python)
 - **Frontend**: HTML5, CSS3, JavaScript (Vanilla)
-- **AI**: OpenAI GPT-3.5-turbo API
+- **AI**: Gemini API
 - **Database**: SQLite (for question history)
 - **Styling**: Modern CSS with gradients and animations
 
@@ -32,7 +32,7 @@ A beautiful, modern web application that helps students get instant summaries, d
 
 ### Prerequisites
 - Python 3.7 or higher
-- OpenAI API key
+- Gemini API key
 
 ### Setup Instructions
 
@@ -64,7 +64,7 @@ A beautiful, modern web application that helps students get instant summaries, d
 ## 🔧 Configuration
 
 ### Environment Variables
-- `OPENAI_API_KEY`: Your OpenAI API key (required)
+- `YOUR_API_KEY`: Your Gemini API key (required)
 
 ### Database
 The application automatically creates a SQLite database (`research_assistant.db`) to store question history.
@@ -160,7 +160,7 @@ This project is open source and available under the MIT License.
 ## 🆘 Support
 
 If you encounter any issues:
-1. Check that your OpenAI API key is valid
+1. Check that your Gemini API key is valid
 2. Ensure all dependencies are installed
 3. Check the console for error messages
 4. Verify your internet connection
@@ -175,4 +175,4 @@ This application is perfect for:
 
 ---
 
-**Built with ❤️ for education and learning** 
+**Built to help for education and learning** 
